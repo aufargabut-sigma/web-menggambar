@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menggambar</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="toolbar">
+            <button id="pencil" class="tool active">Pensil Warna</button>
+            <button id="brush" class="tool">Kuas</button>
+            <button id="eraser" class="tool">Penghapus</button>
+            <button id="fill" class="tool">isi</button>
+            <button id="undo">Undo</button>
+            <button id="redo">Redo</button>
+            <input type="color" id="colorPicker" value="#000000">
+            <input type="range" id="brushSize" min="1" max="50" value="5">
+            <span id="sizeLabel">5</span>
+            <button id="save">Simpan sebagai PNG</button>
+        </div>
+        <canvas id="canvas"></canvas>
+         <footer>
+    <P>&copy;2025 aufar</P>
+   </footer>
+    </div>
+    <script src="script.js"></script> <footer>
+   </footer>
+     
+</body>
+</html>

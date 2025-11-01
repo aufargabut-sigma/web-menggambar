@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 1200px;
+    height: 100vh;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.toolbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background-color: #e0e0e0;
+    border-bottom: 1px solid #ccc;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tool, button {
+    padding: 8px 12px;
+    border: none;
+    background-color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.tool:hover, button:hover {
+    background-color: #d0d0d0;
+}
+
+.tool.active {
+    background-color: #ccc;
+}
+
+input[type="color"] {
+    width: 40px;
+    height: 40px;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="range"] {
+    width: 100px;
+}
+
+#sizeLabel {
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+canvas {
+    flex: 1;
+    background-color: #fff;
+    cursor: crosshair;
+    touch-action: none; /* Prevents scrolling on mobile */
+}
+
+@media (max-width: 768px) {
+    .toolbar {
+        flex-direction: column;
+        padding: 5px;
+    }
+    .tool, button {
+        width: 100%;
+        margin: 2px 0;
+    }
+    input[type="range"] {
+        width: 80%;
+    }
+}
